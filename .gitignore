@@ -4,7 +4,7 @@ __pycache__/
 *.pyo
 *.pyd
 
-# Virtual Environment
+# Virtual Environments
 venv/
 env/
 .venv/
@@ -15,16 +15,18 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Model / temp files
+# Secrets
+.env
+
+# Logs
 *.log
-*.tmp
 
 # OS files
 .DS_Store
 Thumbs.db
 
-# Environment secrets
-.env
-
-# Large datasets (optional)
+# Dataset files
 *.csv
+
+# Temp files
+*.tmp
