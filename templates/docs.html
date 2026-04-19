@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FraudShield Docs</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 15% 20%, rgba(255,179,0,.12), transparent 25%),
+radial-gradient(circle at 85% 80%, rgba(0,180,255,.10), transparent 25%);
+z-index:-1;
+}
+
+/* Navbar */
+nav{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+width:92%;
+max-width:1200px;
+padding:18px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(16px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:18px;
+z-index:100;
+}
+
+.logo{
+font-size:24px;
+font-weight:800;
+}
+
+.logo span{
+color:#ffb300;
+}
+
+nav a{
+text-decoration:none;
+color:#aaa;
+margin-left:24px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#fff;
+}
+
+/* Hero */
+.hero{
+padding:150px 8% 60px;
+text-align:center;
+}
+
+.hero h1{
+font-size:64px;
+font-weight:800;
+letter-spacing:-3px;
+}
+
+.hero h1 span{
+color:#ffb300;
+}
+
+.hero p{
+margin-top:20px;
+color:#999;
+font-size:18px;
+max-width:700px;
+margin-left:auto;
+margin-right:auto;
+line-height:1.8;
+}
+
+/* Sections */
+.container{
+padding:20px 8% 80px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+}
+
+.card{
+background:rgba(255,255,255,.04);
+padding:30px;
+border-radius:22px;
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(16px);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+font-size:22px;
+margin-bottom:16px;
+color:#ffb300;
+}
+
+.card p,
+.card li{
+color:#aaa;
+line-height:1.8;
+font-size:15px;
+}
+
+ul{
+padding-left:18px;
+}
+
+/* Developer Section */
+.dev-section{
+padding:0 8% 70px;
+}
+
+.dev-card{
+max-width:760px;
+margin:auto;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+border-radius:24px;
+padding:35px;
+backdrop-filter:blur(16px);
+text-align:center;
+box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+
+.dev-label{
+font-size:13px;
+letter-spacing:2px;
+text-transform:uppercase;
+color:#ffb300;
+margin-bottom:14px;
+font-weight:700;
+}
+
+.dev-name{
+font-size:34px;
+font-weight:800;
+margin-bottom:10px;
+}
+
+.dev-role{
+font-size:18px;
+color:#ccc;
+margin-bottom:16px;
+}
+
+.dev-email{
+font-size:16px;
+color:#999;
+}
+
+.dev-email a{
+color:#ffb300;
+text-decoration:none;
+}
+
+.dev-email a:hover{
+color:#fff;
+}
+
+/* Footer */
+.footer{
+text-align:center;
+padding:35px;
+color:#777;
+border-top:1px solid rgba(255,255,255,.06);
+font-size:14px;
+}
+
+/* Mobile */
+@media(max-width:700px){
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.dev-name{
+font-size:28px;
+}
+
+.dev-role{
+font-size:16px;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Fraud<span>Shield</span></div>
+
+<div>
+<a href="/">Home</a>
+<a href="/predict">Scanner</a>
+<a href="/docs">Docs</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>FraudShield <span>Documentation</span></h1>
+<p>
+Complete guide to the AI powered fraud detection platform built using Flask and Machine Learning.
+</p>
+</section>
+
+<section class="container">
+
+<div class="card">
+<h3>📘 About Project</h3>
+<p>
+FraudShield detects suspicious financial transactions using trained machine learning models.
+Users submit transaction data and receive instant fraud analysis.
+</p>
+</div>
+
+<div class="card">
+<h3>⚡ Features</h3>
+<ul>
+<li>Real-time fraud detection</li>
+<li>Modern premium dashboard</li>
+<li>Fast prediction system</li>
+<li>Responsive UI</li>
+<li>Validation & security checks</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧠 Tech Stack</h3>
+<ul>
+<li>Python</li>
+<li>Flask</li>
+<li>Scikit-learn</li>
+<li>NumPy</li>
+<li>HTML / CSS / JS</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📊 Dataset</h3>
+<p>
+Trained using PaySim dataset with over 6.3 million transaction rows containing realistic fraud behavior patterns.
+</p>
+</div>
+
+<div class="card">
+<h3>⚙ How It Works</h3>
+<ul>
+<li>User enters transaction details</li>
+<li>Backend receives data</li>
+<li>ML model predicts fraud or safe</li>
+<li>Results shown instantly</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🚀 Future Upgrades</h3>
+<ul>
+<li>User Login System</li>
+<li>Admin Dashboard</li>
+<li>Live Charts</li>
+<li>Bank API Integration</li>
+<li>Deep Learning Upgrade</li>
+</ul>
+</div>
+
+</section>
+
+<!-- Developer Section -->
+<section class="dev-section">
+
+<div class="dev-card">
+
+<div class="dev-label">Developer</div>
+
+<div class="dev-name">
+Vishwanath Ashok Todkar
+</div>
+
+<div class="dev-role">
+Application Developer (Android / iOS)
+</div>
+
+<div class="dev-email">
+Email:
+<a href="mailto:todkarvishwanath72@gmail.com">
+todkarvishwanath72@gmail.com
+</a>
+</div>
+
+</div>
+
+</section>
+
+<div class="footer">
+FraudShield © 2026 • Built with Flask & AI
+</div>
+
+</body>
+</html>

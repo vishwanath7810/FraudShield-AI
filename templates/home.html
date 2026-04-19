@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FraudShield AI</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:#050505;
+color:#fff;
+overflow-x:hidden;
+}
+
+/* Background */
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 10% 20%, rgba(255,170,0,.14), transparent 25%),
+radial-gradient(circle at 90% 80%, rgba(0,180,255,.12), transparent 25%);
+z-index:-1;
+}
+
+/* Navbar */
+nav{
+position:fixed;
+top:20px;
+left:50%;
+transform:translateX(-50%);
+width:92%;
+max-width:1250px;
+padding:18px 30px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(16px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:18px;
+z-index:100;
+}
+
+.logo{
+font-size:24px;
+font-weight:800;
+letter-spacing:-1px;
+}
+
+.logo span{
+color:#ffb300;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#aaa;
+margin-left:28px;
+font-size:15px;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#fff;
+}
+
+/* Hero */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding:0 8%;
+}
+
+.wrap{
+display:grid;
+grid-template-columns:1.1fr .9fr;
+gap:60px;
+align-items:center;
+width:100%;
+}
+
+.hero h1{
+font-size:72px;
+line-height:1.05;
+font-weight:800;
+letter-spacing:-3px;
+}
+
+.gradient{
+background:linear-gradient(90deg,#ffb300,#ff6a00,#00c6ff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+margin-top:25px;
+font-size:18px;
+line-height:1.8;
+color:#999;
+max-width:560px;
+}
+
+.btns{
+margin-top:35px;
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:16px 28px;
+border-radius:14px;
+text-decoration:none;
+font-weight:600;
+transition:.35s;
+}
+
+.primary{
+background:linear-gradient(90deg,#ffb300,#ff7300);
+color:#000;
+}
+
+.primary:hover{
+transform:translateY(-4px);
+box-shadow:0 20px 40px rgba(255,140,0,.28);
+}
+
+.secondary{
+border:1px solid rgba(255,255,255,.08);
+background:rgba(255,255,255,.03);
+color:#fff;
+}
+
+.secondary:hover{
+background:rgba(255,255,255,.08);
+}
+
+/* Right Card */
+.card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.08);
+border-radius:24px;
+padding:32px;
+backdrop-filter:blur(18px);
+box-shadow:0 20px 60px rgba(0,0,0,.4);
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+.card h3{
+font-size:22px;
+margin-bottom:20px;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+padding:15px 0;
+border-bottom:1px solid rgba(255,255,255,.06);
+color:#aaa;
+}
+
+.row strong{
+color:#fff;
+}
+
+/* Stats */
+.stats{
+padding:20px 8% 80px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:22px;
+}
+
+.stat{
+background:rgba(255,255,255,.04);
+padding:28px;
+border-radius:18px;
+text-align:center;
+border:1px solid rgba(255,255,255,.06);
+transition:.3s;
+}
+
+.stat:hover{
+transform:translateY(-8px);
+}
+
+.stat h2{
+font-size:38px;
+color:#ffb300;
+}
+
+.stat p{
+margin-top:10px;
+color:#999;
+}
+
+/* Responsive */
+@media(max-width:950px){
+.wrap{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+margin:auto;
+margin-top:20px;
+}
+
+.btns{
+justify-content:center;
+}
+
+.stats{
+grid-template-columns:1fr 1fr;
+}
+}
+
+@media(max-width:600px){
+.hero h1{
+font-size:42px;
+}
+
+.stats{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Fraud<span>Shield</span></div>
+
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/predict">Scanner</a>
+<a href="/docs">Docs</a>
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="wrap">
+
+<div>
+<h1>
+Detect Fraud <br>
+<span class="gradient">Before It Happens.</span>
+</h1>
+
+<p>
+AI powered fraud detection trained on millions of real transaction records.
+Detect suspicious banking activity instantly with machine learning.
+</p>
+
+<div class="btns">
+<a href="/predict" class="btn primary">Launch Scanner</a>
+</div>
+</div>
+
+<div class="card">
+
+<h3>Live Security Engine</h3>
+
+<div class="row">
+<span>Status</span>
+<strong>Online</strong>
+</div>
+
+<div class="row">
+<span>Accuracy</span>
+<strong>97.2%</strong>
+</div>
+
+<div class="row">
+<span>Latency</span>
+<strong>42ms</strong>
+</div>
+
+<div class="row">
+<span>Threat Detection</span>
+<strong>24/7</strong>
+</div>
+
+<div class="row">
+<span>Transactions</span>
+<strong>6.3M+</strong>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+<div class="stat">
+<h2>6.3M+</h2>
+<p>Training Records</p>
+</div>
+
+<div class="stat">
+<h2>97%</h2>
+<p>Accuracy Rate</p>
+</div>
+
+<div class="stat">
+<h2>42ms</h2>
+<p>Detection Speed</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Protection</p>
+</div>
+
+</section>
+
+</body>
+</html>
